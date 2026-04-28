@@ -1,0 +1,22 @@
+Sample Test Data
+
+Suppliers Table
+1, Tech Distributors, 9876543210
+2, Office Hub, office@example.com
+3, Smart Gadgets, 9123456780
+
+Products Table
+101, Keyboard, 799.00, 25, 1
+102, Mouse, 499.00, 8, 1
+103, Notebook Pack, 120.00, 30, 2
+104, USB Cable, 199.00, 5, 3
+105, Monitor, 8999.00, 12, 1
+
+Suggested Manual Testing
+1. Add all suppliers first.
+2. Add products using supplier IDs already present in suppliers table.
+3. Search for "Mouse" and verify filtering works.
+4. Decrease stock of product 105 and verify quantity changes.
+5. Try entering a negative quantity and verify the error message appears.
+6. Click Low Stock and verify products with quantity below 10 appear.
+7. Export the inventory and verify the CSV file is created.

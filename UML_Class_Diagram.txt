@@ -1,0 +1,137 @@
+Inventory Management System - UML Class Diagram
+
++----------------------+
+|       Product        |
++----------------------+
+| - id: int            |
+| - name: String       |
+| - price: double      |
+| - quantity: int      |
+| - supplierId: int    |
++----------------------+
+| + Product()          |
+| + Product(...)       |
+| + getters/setters    |
+| + toString(): String |
++----------------------+
+
++----------------------+
+|      Supplier        |
++----------------------+
+| - id: int            |
+| - name: String       |
+| - contact: String    |
++----------------------+
+| + Supplier()         |
+| + Supplier(...)      |
+| + getters/setters    |
+| + toString(): String |
++----------------------+
+
++------------------------------+
+|     InventoryManager         |
++------------------------------+
+| - products: List<Product>    |
+| - suppliers: Map<Integer,    |
+|              Supplier>       |
++------------------------------+
+| + addProduct()               |
+| + updateProduct()            |
+| + deleteProduct()            |
+| + getAllProducts()           |
+| + searchProducts()           |
+| + getLowStockProducts()      |
+| + addSupplier()              |
+| + getSupplier()              |
+| + getAllSuppliers()          |
++------------------------------+
+
++---------------------------+
+|      DBConnection         |
++---------------------------+
+| - URL: String             |
++---------------------------+
+| + getConnection()         |
+| + initializeDatabase()    |
++---------------------------+
+
++---------------------------+
+|       ProductDAO          |
++---------------------------+
+| + addProduct()            |
+| + updateProduct()         |
+| + deleteProduct()         |
+| + getProductById()        |
+| + getAllProducts()        |
+| + searchProducts()        |
+| + getLowStockProducts()   |
+| + updateStock()           |
++---------------------------+
+
++---------------------------+
+|      SupplierDAO          |
++---------------------------+
+| + addSupplier()           |
+| + updateSupplier()        |
+| + deleteSupplier()        |
+| + getSupplierById()       |
+| + getAllSuppliers()       |
++---------------------------+
+
++---------------------------+
+|      FileHandler          |
++---------------------------+
+| + exportProductsToCsv()   |
++---------------------------+
+
++---------------------------+
+|     InputValidator        |
++---------------------------+
+| + parsePositiveInt()      |
+| + parsePositiveDouble()   |
+| + requireText()           |
++---------------------------+
+
++---------------------------+
+|       MainFrame           |
++---------------------------+
+| - productDAO              |
+| - supplierDAO             |
+| - inventoryManager        |
+| - productTable            |
+| - supplierTable           |
+| - searchField             |
+| - statusLabel             |
++---------------------------+
+| + refreshAllTables()      |
+| + loadProducts()          |
+| + loadSuppliers()         |
+| + searchProducts()        |
+| + exportProducts()        |
+| + startLowStockMonitor()  |
++---------------------------+
+
++---------------------------+
+|     AddProductForm        |
++---------------------------+
+| - text fields             |
++---------------------------+
+| + saveProduct()           |
++---------------------------+
+
++---------------------------+
+|     AddSupplierForm       |
++---------------------------+
+| - text fields             |
++---------------------------+
+| + saveSupplier()          |
++---------------------------+
+
+Relationships:
+- Main uses MainFrame and DBConnection
+- MainFrame uses ProductDAO, SupplierDAO, InventoryManager, FileHandler
+- ProductDAO works with Product and DBConnection
+- SupplierDAO works with Supplier and DBConnection
+- InventoryManager stores Product objects in ArrayList
+- InventoryManager stores Supplier objects in HashMap
+- Product has a supplierId that links to Supplier

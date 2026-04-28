@@ -1,0 +1,884 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2223 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(INVENTORY MANAGEMENT SYSTEM PRESENTATION NOTES) Tj
+1 0 0 1 50 727 Tm
+() Tj
+1 0 0 1 50 712 Tm
+() Tj
+1 0 0 1 50 697 Tm
+(TITLE) Tj
+1 0 0 1 50 682 Tm
+() Tj
+1 0 0 1 50 667 Tm
+() Tj
+1 0 0 1 50 652 Tm
+(Inventory Management System using Java Swing and JDBC) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+(1. INTRODUCTION) Tj
+1 0 0 1 50 607 Tm
+() Tj
+1 0 0 1 50 592 Tm
+() Tj
+1 0 0 1 50 577 Tm
+(This project is a desktop-based Inventory Management System developed in Java. It helps) Tj
+1 0 0 1 50 562 Tm
+(manage products, stock levels, and supplier details using a graphical user interface. The) Tj
+1 0 0 1 50 547 Tm
+(application is built using Java Swing for the front end and JDBC with SQLite for the back) Tj
+1 0 0 1 50 532 Tm
+(end.) Tj
+1 0 0 1 50 517 Tm
+() Tj
+1 0 0 1 50 502 Tm
+(The main goal of the project is to simplify inventory operations such as adding new) Tj
+1 0 0 1 50 487 Tm
+(products, updating stock, managing supplier information, searching for records, and) Tj
+1 0 0 1 50 472 Tm
+(exporting data.) Tj
+1 0 0 1 50 457 Tm
+() Tj
+1 0 0 1 50 442 Tm
+(2. TECHNOLOGIES USED) Tj
+1 0 0 1 50 427 Tm
+() Tj
+1 0 0 1 50 412 Tm
+() Tj
+1 0 0 1 50 397 Tm
+(? Programming Language: Java) Tj
+1 0 0 1 50 382 Tm
+(? GUI Framework: Swing) Tj
+1 0 0 1 50 367 Tm
+(? Database Connectivity: JDBC) Tj
+1 0 0 1 50 352 Tm
+(? Database Used: SQLite) Tj
+1 0 0 1 50 337 Tm
+(? IDE: VS Code) Tj
+1 0 0 1 50 322 Tm
+(? Platform: Mac) Tj
+1 0 0 1 50 307 Tm
+() Tj
+1 0 0 1 50 292 Tm
+(3. MAIN CONCEPTS USED) Tj
+1 0 0 1 50 277 Tm
+() Tj
+1 0 0 1 50 262 Tm
+() Tj
+1 0 0 1 50 247 Tm
+(A. Object-Oriented Programming) Tj
+1 0 0 1 50 232 Tm
+() Tj
+1 0 0 1 50 217 Tm
+(The project is based on OOP principles.) Tj
+1 0 0 1 50 202 Tm
+() Tj
+1 0 0 1 50 187 Tm
+(? `Product` class represents each product in the inventory.) Tj
+1 0 0 1 50 172 Tm
+(? `Supplier` class represents supplier details.) Tj
+1 0 0 1 50 157 Tm
+(? `InventoryManager` manages product and supplier data in memory.) Tj
+1 0 0 1 50 142 Tm
+() Tj
+1 0 0 1 50 127 Tm
+(Important OOP features used:) Tj
+1 0 0 1 50 112 Tm
+() Tj
+1 0 0 1 50 97 Tm
+(? Classes and Objects) Tj
+1 0 0 1 50 82 Tm
+(? Constructors) Tj
+1 0 0 1 50 67 Tm
+(? Encapsulation using private fields and public getters/setters) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Length 2132 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(? Modular design using packages) Tj
+1 0 0 1 50 727 Tm
+() Tj
+1 0 0 1 50 712 Tm
+(B. Collections Framework) Tj
+1 0 0 1 50 697 Tm
+() Tj
+1 0 0 1 50 682 Tm
+(The project uses Java Collections for in-memory management.) Tj
+1 0 0 1 50 667 Tm
+() Tj
+1 0 0 1 50 652 Tm
+(? `ArrayList<Product>` is used to store products.) Tj
+1 0 0 1 50 637 Tm
+(? `HashMap<Integer, Supplier>` is used to store suppliers.) Tj
+1 0 0 1 50 622 Tm
+() Tj
+1 0 0 1 50 607 Tm
+(This helps demonstrate collection-based CRUD operations before and alongside database) Tj
+1 0 0 1 50 592 Tm
+(operations.) Tj
+1 0 0 1 50 577 Tm
+() Tj
+1 0 0 1 50 562 Tm
+(C. Exception Handling) Tj
+1 0 0 1 50 547 Tm
+() Tj
+1 0 0 1 50 532 Tm
+(Exception handling is used to make the application safe and user-friendly.) Tj
+1 0 0 1 50 517 Tm
+() Tj
+1 0 0 1 50 502 Tm
+(? Invalid numeric input is handled.) Tj
+1 0 0 1 50 487 Tm
+(? Empty fields are prevented.) Tj
+1 0 0 1 50 472 Tm
+(? Negative stock is not allowed.) Tj
+1 0 0 1 50 457 Tm
+(? Database errors are caught and shown using dialog messages.) Tj
+1 0 0 1 50 442 Tm
+() Tj
+1 0 0 1 50 427 Tm
+(D. File Handling) Tj
+1 0 0 1 50 412 Tm
+() Tj
+1 0 0 1 50 397 Tm
+(The project supports exporting inventory data into a CSV file.) Tj
+1 0 0 1 50 382 Tm
+() Tj
+1 0 0 1 50 367 Tm
+(? `FileWriter` and `BufferedWriter` are used.) Tj
+1 0 0 1 50 352 Tm
+(? This feature is useful for reports and backup.) Tj
+1 0 0 1 50 337 Tm
+() Tj
+1 0 0 1 50 322 Tm
+(E. GUI Programming with Swing) Tj
+1 0 0 1 50 307 Tm
+() Tj
+1 0 0 1 50 292 Tm
+(Java Swing is used to create the complete desktop application interface.) Tj
+1 0 0 1 50 277 Tm
+() Tj
+1 0 0 1 50 262 Tm
+(GUI components used:) Tj
+1 0 0 1 50 247 Tm
+() Tj
+1 0 0 1 50 232 Tm
+(? `JFrame`) Tj
+1 0 0 1 50 217 Tm
+(? `JDialog`) Tj
+1 0 0 1 50 202 Tm
+(? `JButton`) Tj
+1 0 0 1 50 187 Tm
+(? `JLabel`) Tj
+1 0 0 1 50 172 Tm
+(? `JTextField`) Tj
+1 0 0 1 50 157 Tm
+(? `JTable`) Tj
+1 0 0 1 50 142 Tm
+(? `JScrollPane`) Tj
+1 0 0 1 50 127 Tm
+(? `JOptionPane`) Tj
+1 0 0 1 50 112 Tm
+() Tj
+1 0 0 1 50 97 Tm
+(F. JDBC) Tj
+1 0 0 1 50 82 Tm
+() Tj
+1 0 0 1 50 67 Tm
+(JDBC is used to connect Java to the SQLite database.) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 1871 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+() Tj
+1 0 0 1 50 727 Tm
+(Main JDBC elements used:) Tj
+1 0 0 1 50 712 Tm
+() Tj
+1 0 0 1 50 697 Tm
+(? `Connection`) Tj
+1 0 0 1 50 682 Tm
+(? `PreparedStatement`) Tj
+1 0 0 1 50 667 Tm
+(? `ResultSet`) Tj
+1 0 0 1 50 652 Tm
+(? SQL queries for insert, update, delete, and select) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+(Prepared statements are used because they are safer and better for handling input values.) Tj
+1 0 0 1 50 607 Tm
+() Tj
+1 0 0 1 50 592 Tm
+(G. Database Design) Tj
+1 0 0 1 50 577 Tm
+() Tj
+1 0 0 1 50 562 Tm
+(The application uses two tables:) Tj
+1 0 0 1 50 547 Tm
+() Tj
+1 0 0 1 50 532 Tm
+(#### Products Table) Tj
+1 0 0 1 50 517 Tm
+() Tj
+1 0 0 1 50 502 Tm
+(? `id`) Tj
+1 0 0 1 50 487 Tm
+(? `name`) Tj
+1 0 0 1 50 472 Tm
+(? `price`) Tj
+1 0 0 1 50 457 Tm
+(? `quantity`) Tj
+1 0 0 1 50 442 Tm
+(? `supplier_id`) Tj
+1 0 0 1 50 427 Tm
+() Tj
+1 0 0 1 50 412 Tm
+(#### Suppliers Table) Tj
+1 0 0 1 50 397 Tm
+() Tj
+1 0 0 1 50 382 Tm
+(? `id`) Tj
+1 0 0 1 50 367 Tm
+(? `name`) Tj
+1 0 0 1 50 352 Tm
+(? `contact`) Tj
+1 0 0 1 50 337 Tm
+() Tj
+1 0 0 1 50 322 Tm
+(The `supplier_id` in the products table connects each product to a supplier.) Tj
+1 0 0 1 50 307 Tm
+() Tj
+1 0 0 1 50 292 Tm
+(H. Multithreading) Tj
+1 0 0 1 50 277 Tm
+() Tj
+1 0 0 1 50 262 Tm
+(A background thread checks whether any products have low stock.) Tj
+1 0 0 1 50 247 Tm
+() Tj
+1 0 0 1 50 232 Tm
+(? If quantity is less than 10, the status bar gives a warning.) Tj
+1 0 0 1 50 217 Tm
+(? This runs without freezing the GUI.) Tj
+1 0 0 1 50 202 Tm
+() Tj
+1 0 0 1 50 187 Tm
+(4. PROJECT STRUCTURE) Tj
+1 0 0 1 50 172 Tm
+() Tj
+1 0 0 1 50 157 Tm
+() Tj
+1 0 0 1 50 142 Tm
+(? `src/model`) Tj
+1 0 0 1 50 127 Tm
+(  - `Product.java`) Tj
+1 0 0 1 50 112 Tm
+(  - `Supplier.java`) Tj
+1 0 0 1 50 97 Tm
+(? `src/service`) Tj
+1 0 0 1 50 82 Tm
+(  - `InventoryManager.java`) Tj
+1 0 0 1 50 67 Tm
+(? `src/dao`) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Length 2082 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(  - `DBConnection.java`) Tj
+1 0 0 1 50 727 Tm
+(  - `ProductDAO.java`) Tj
+1 0 0 1 50 712 Tm
+(  - `SupplierDAO.java`) Tj
+1 0 0 1 50 697 Tm
+(? `src/ui`) Tj
+1 0 0 1 50 682 Tm
+(  - `MainFrame.java`) Tj
+1 0 0 1 50 667 Tm
+(  - `AddProductForm.java`) Tj
+1 0 0 1 50 652 Tm
+(  - `AddSupplierForm.java`) Tj
+1 0 0 1 50 637 Tm
+(? `src/util`) Tj
+1 0 0 1 50 622 Tm
+(  - `InputValidator.java`) Tj
+1 0 0 1 50 607 Tm
+(  - `FileHandler.java`) Tj
+1 0 0 1 50 592 Tm
+(? `src/Main.java`) Tj
+1 0 0 1 50 577 Tm
+() Tj
+1 0 0 1 50 562 Tm
+(5. HOW THE PROJECT WORKS) Tj
+1 0 0 1 50 547 Tm
+() Tj
+1 0 0 1 50 532 Tm
+() Tj
+1 0 0 1 50 517 Tm
+(Step 1: Application Starts) Tj
+1 0 0 1 50 502 Tm
+() Tj
+1 0 0 1 50 487 Tm
+(The program starts from `Main.java`.) Tj
+1 0 0 1 50 472 Tm
+() Tj
+1 0 0 1 50 457 Tm
+(? It sets the look and feel of the Swing interface.) Tj
+1 0 0 1 50 442 Tm
+(? It initializes the SQLite database.) Tj
+1 0 0 1 50 427 Tm
+(? It opens the main application window.) Tj
+1 0 0 1 50 412 Tm
+() Tj
+1 0 0 1 50 397 Tm
+(Step 2: Database Initialization) Tj
+1 0 0 1 50 382 Tm
+() Tj
+1 0 0 1 50 367 Tm
+(`DBConnection.java` creates the database connection and creates the required tables if) Tj
+1 0 0 1 50 352 Tm
+(they do not already exist.) Tj
+1 0 0 1 50 337 Tm
+() Tj
+1 0 0 1 50 322 Tm
+(This means the application can prepare its database automatically when it runs.) Tj
+1 0 0 1 50 307 Tm
+() Tj
+1 0 0 1 50 292 Tm
+(Step 3: Main Window Opens) Tj
+1 0 0 1 50 277 Tm
+() Tj
+1 0 0 1 50 262 Tm
+(The `MainFrame` class creates the main interface.) Tj
+1 0 0 1 50 247 Tm
+() Tj
+1 0 0 1 50 232 Tm
+(It contains:) Tj
+1 0 0 1 50 217 Tm
+() Tj
+1 0 0 1 50 202 Tm
+(? Product table) Tj
+1 0 0 1 50 187 Tm
+(? Supplier table) Tj
+1 0 0 1 50 172 Tm
+(? Search box) Tj
+1 0 0 1 50 157 Tm
+(? Buttons for add, update, delete, stock management, low stock, and export) Tj
+1 0 0 1 50 142 Tm
+() Tj
+1 0 0 1 50 127 Tm
+(Step 4: Product and Supplier Management) Tj
+1 0 0 1 50 112 Tm
+() Tj
+1 0 0 1 50 97 Tm
+(When the user clicks add or update:) Tj
+1 0 0 1 50 82 Tm
+() Tj
+1 0 0 1 50 67 Tm
+(? A form opens in a dialog box.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 2015 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(? Input is taken from text fields.) Tj
+1 0 0 1 50 727 Tm
+(? Input is validated.) Tj
+1 0 0 1 50 712 Tm
+(? DAO classes save the data in the database.) Tj
+1 0 0 1 50 697 Tm
+() Tj
+1 0 0 1 50 682 Tm
+(Step 5: CRUD Operations) Tj
+1 0 0 1 50 667 Tm
+() Tj
+1 0 0 1 50 652 Tm
+(The application supports:) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+(? Add Product) Tj
+1 0 0 1 50 607 Tm
+(? Update Product) Tj
+1 0 0 1 50 592 Tm
+(? Delete Product) Tj
+1 0 0 1 50 577 Tm
+(? View Products) Tj
+1 0 0 1 50 562 Tm
+(? Add Supplier) Tj
+1 0 0 1 50 547 Tm
+(? Update Supplier) Tj
+1 0 0 1 50 532 Tm
+(? Delete Supplier) Tj
+1 0 0 1 50 517 Tm
+(? View Suppliers) Tj
+1 0 0 1 50 502 Tm
+() Tj
+1 0 0 1 50 487 Tm
+(These operations are handled by:) Tj
+1 0 0 1 50 472 Tm
+() Tj
+1 0 0 1 50 457 Tm
+(? `ProductDAO`) Tj
+1 0 0 1 50 442 Tm
+(? `SupplierDAO`) Tj
+1 0 0 1 50 427 Tm
+() Tj
+1 0 0 1 50 412 Tm
+(Step 6: Stock Management) Tj
+1 0 0 1 50 397 Tm
+() Tj
+1 0 0 1 50 382 Tm
+(The user can:) Tj
+1 0 0 1 50 367 Tm
+() Tj
+1 0 0 1 50 352 Tm
+(? Increase stock) Tj
+1 0 0 1 50 337 Tm
+(? Decrease stock) Tj
+1 0 0 1 50 322 Tm
+() Tj
+1 0 0 1 50 307 Tm
+(The stock update is validated so quantity never becomes negative.) Tj
+1 0 0 1 50 292 Tm
+() Tj
+1 0 0 1 50 277 Tm
+(Step 7: Search and Filter) Tj
+1 0 0 1 50 262 Tm
+() Tj
+1 0 0 1 50 247 Tm
+(The search feature allows users to find products by name.) Tj
+1 0 0 1 50 232 Tm
+() Tj
+1 0 0 1 50 217 Tm
+(? The GUI sends the search text to `ProductDAO`) Tj
+1 0 0 1 50 202 Tm
+(? The DAO runs a SQL query using `LIKE`) Tj
+1 0 0 1 50 187 Tm
+(? Matching products are shown in the table) Tj
+1 0 0 1 50 172 Tm
+() Tj
+1 0 0 1 50 157 Tm
+(Step 8: Low Stock Alert) Tj
+1 0 0 1 50 142 Tm
+() Tj
+1 0 0 1 50 127 Tm
+(The system checks products with quantity below 10.) Tj
+1 0 0 1 50 112 Tm
+() Tj
+1 0 0 1 50 97 Tm
+(? The user can press the `Low Stock` button to filter those products) Tj
+1 0 0 1 50 82 Tm
+(? A background thread also keeps monitoring low stock and updates the status label) Tj
+1 0 0 1 50 67 Tm
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Length 1904 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(Step 9: Export to CSV) Tj
+1 0 0 1 50 727 Tm
+() Tj
+1 0 0 1 50 712 Tm
+(When the user clicks `Export CSV`:) Tj
+1 0 0 1 50 697 Tm
+() Tj
+1 0 0 1 50 682 Tm
+(? Product data is read from the database) Tj
+1 0 0 1 50 667 Tm
+(? The system creates a CSV file) Tj
+1 0 0 1 50 652 Tm
+(? The file can be used for reporting or backup) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+(6. FEATURES IMPLEMENTED) Tj
+1 0 0 1 50 607 Tm
+() Tj
+1 0 0 1 50 592 Tm
+() Tj
+1 0 0 1 50 577 Tm
+(? Add Product) Tj
+1 0 0 1 50 562 Tm
+(? Update Product) Tj
+1 0 0 1 50 547 Tm
+(? Delete Product) Tj
+1 0 0 1 50 532 Tm
+(? View Products) Tj
+1 0 0 1 50 517 Tm
+(? Search Product) Tj
+1 0 0 1 50 502 Tm
+(? Increase Stock) Tj
+1 0 0 1 50 487 Tm
+(? Decrease Stock) Tj
+1 0 0 1 50 472 Tm
+(? Low Stock Alert) Tj
+1 0 0 1 50 457 Tm
+(? Add Supplier) Tj
+1 0 0 1 50 442 Tm
+(? Update Supplier) Tj
+1 0 0 1 50 427 Tm
+(? Delete Supplier) Tj
+1 0 0 1 50 412 Tm
+(? View Suppliers) Tj
+1 0 0 1 50 397 Tm
+(? Export Inventory to CSV) Tj
+1 0 0 1 50 382 Tm
+() Tj
+1 0 0 1 50 367 Tm
+(7. WHY SQLITE WAS USED) Tj
+1 0 0 1 50 352 Tm
+() Tj
+1 0 0 1 50 337 Tm
+() Tj
+1 0 0 1 50 322 Tm
+(SQLite was selected because:) Tj
+1 0 0 1 50 307 Tm
+() Tj
+1 0 0 1 50 292 Tm
+(? It is lightweight) Tj
+1 0 0 1 50 277 Tm
+(? It does not require separate server installation) Tj
+1 0 0 1 50 262 Tm
+(? It is easy for desktop applications) Tj
+1 0 0 1 50 247 Tm
+(? It is beginner-friendly for academic projects) Tj
+1 0 0 1 50 232 Tm
+() Tj
+1 0 0 1 50 217 Tm
+(The database used in this project is SQLite, not PostgreSQL or MySQL.) Tj
+1 0 0 1 50 202 Tm
+() Tj
+1 0 0 1 50 187 Tm
+(8. IMPORTANT CLASSES EXPLANATION) Tj
+1 0 0 1 50 172 Tm
+() Tj
+1 0 0 1 50 157 Tm
+() Tj
+1 0 0 1 50 142 Tm
+(`Product.java`) Tj
+1 0 0 1 50 127 Tm
+() Tj
+1 0 0 1 50 112 Tm
+(Stores all product-related fields and methods.) Tj
+1 0 0 1 50 97 Tm
+() Tj
+1 0 0 1 50 82 Tm
+(`Supplier.java`) Tj
+1 0 0 1 50 67 Tm
+() Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Length 1916 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+(Stores supplier details.) Tj
+1 0 0 1 50 727 Tm
+() Tj
+1 0 0 1 50 712 Tm
+(`InventoryManager.java`) Tj
+1 0 0 1 50 697 Tm
+() Tj
+1 0 0 1 50 682 Tm
+(Demonstrates use of collections like `ArrayList` and `HashMap`.) Tj
+1 0 0 1 50 667 Tm
+() Tj
+1 0 0 1 50 652 Tm
+(`DBConnection.java`) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+(Creates the SQLite connection and initializes tables.) Tj
+1 0 0 1 50 607 Tm
+() Tj
+1 0 0 1 50 592 Tm
+(`ProductDAO.java`) Tj
+1 0 0 1 50 577 Tm
+() Tj
+1 0 0 1 50 562 Tm
+(Handles all product database operations such as add, update, delete, search, and stock) Tj
+1 0 0 1 50 547 Tm
+(update.) Tj
+1 0 0 1 50 532 Tm
+() Tj
+1 0 0 1 50 517 Tm
+(`SupplierDAO.java`) Tj
+1 0 0 1 50 502 Tm
+() Tj
+1 0 0 1 50 487 Tm
+(Handles supplier database operations.) Tj
+1 0 0 1 50 472 Tm
+() Tj
+1 0 0 1 50 457 Tm
+(`InputValidator.java`) Tj
+1 0 0 1 50 442 Tm
+() Tj
+1 0 0 1 50 427 Tm
+(Checks user input before saving it.) Tj
+1 0 0 1 50 412 Tm
+() Tj
+1 0 0 1 50 397 Tm
+(`FileHandler.java`) Tj
+1 0 0 1 50 382 Tm
+() Tj
+1 0 0 1 50 367 Tm
+(Exports product data to CSV.) Tj
+1 0 0 1 50 352 Tm
+() Tj
+1 0 0 1 50 337 Tm
+(`MainFrame.java`) Tj
+1 0 0 1 50 322 Tm
+() Tj
+1 0 0 1 50 307 Tm
+(Acts as the main GUI dashboard.) Tj
+1 0 0 1 50 292 Tm
+() Tj
+1 0 0 1 50 277 Tm
+(`AddProductForm.java` and `AddSupplierForm.java`) Tj
+1 0 0 1 50 262 Tm
+() Tj
+1 0 0 1 50 247 Tm
+(Provide forms for input and update operations.) Tj
+1 0 0 1 50 232 Tm
+() Tj
+1 0 0 1 50 217 Tm
+(9. ADVANTAGES OF THE PROJECT) Tj
+1 0 0 1 50 202 Tm
+() Tj
+1 0 0 1 50 187 Tm
+() Tj
+1 0 0 1 50 172 Tm
+(? Easy-to-use GUI) Tj
+1 0 0 1 50 157 Tm
+(? Supports real database storage) Tj
+1 0 0 1 50 142 Tm
+(? Prevents invalid input) Tj
+1 0 0 1 50 127 Tm
+(? Useful for small shops or inventory labs) Tj
+1 0 0 1 50 112 Tm
+(? Demonstrates multiple Java concepts in one project) Tj
+1 0 0 1 50 97 Tm
+() Tj
+1 0 0 1 50 82 Tm
+(10. LIMITATIONS) Tj
+1 0 0 1 50 67 Tm
+() Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 2754 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+() Tj
+1 0 0 1 50 727 Tm
+(? No login system added yet) Tj
+1 0 0 1 50 712 Tm
+(? Basic UI design) Tj
+1 0 0 1 50 697 Tm
+(? Single-user desktop use) Tj
+1 0 0 1 50 682 Tm
+(? No advanced reporting dashboard) Tj
+1 0 0 1 50 667 Tm
+() Tj
+1 0 0 1 50 652 Tm
+(11. FUTURE IMPROVEMENTS) Tj
+1 0 0 1 50 637 Tm
+() Tj
+1 0 0 1 50 622 Tm
+() Tj
+1 0 0 1 50 607 Tm
+(? Add login authentication) Tj
+1 0 0 1 50 592 Tm
+(? Add category management) Tj
+1 0 0 1 50 577 Tm
+(? Add sales and billing module) Tj
+1 0 0 1 50 562 Tm
+(? Add charts and reports) Tj
+1 0 0 1 50 547 Tm
+(? Add supplier-product relationship validation) Tj
+1 0 0 1 50 532 Tm
+() Tj
+1 0 0 1 50 517 Tm
+(12. CONCLUSION) Tj
+1 0 0 1 50 502 Tm
+() Tj
+1 0 0 1 50 487 Tm
+() Tj
+1 0 0 1 50 472 Tm
+(This Inventory Management System successfully demonstrates how Java can be used to build a) Tj
+1 0 0 1 50 457 Tm
+(complete desktop application using Swing and JDBC. It combines OOP, collections, exception) Tj
+1 0 0 1 50 442 Tm
+(handling, file handling, GUI, database operations, and multithreading in one practical) Tj
+1 0 0 1 50 427 Tm
+(capstone project.) Tj
+1 0 0 1 50 412 Tm
+() Tj
+1 0 0 1 50 397 Tm
+(It is a beginner-friendly but complete project that is suitable for presentation, viva,) Tj
+1 0 0 1 50 382 Tm
+(and lab submission.) Tj
+1 0 0 1 50 367 Tm
+() Tj
+1 0 0 1 50 352 Tm
+(13. SHORT PRESENTATION SCRIPT) Tj
+1 0 0 1 50 337 Tm
+() Tj
+1 0 0 1 50 322 Tm
+() Tj
+1 0 0 1 50 307 Tm
+(Good morning sir/ma'am. My project title is Inventory Management System using Java Swing) Tj
+1 0 0 1 50 292 Tm
+(and JDBC.) Tj
+1 0 0 1 50 277 Tm
+() Tj
+1 0 0 1 50 262 Tm
+(This is a desktop-based application developed in Java to manage products, stock, and) Tj
+1 0 0 1 50 247 Tm
+(suppliers. I used Swing to build the graphical user interface and JDBC with SQLite to) Tj
+1 0 0 1 50 232 Tm
+(connect the application to the database.) Tj
+1 0 0 1 50 217 Tm
+() Tj
+1 0 0 1 50 202 Tm
+(The project includes features like adding, updating, deleting, and viewing products, stock) Tj
+1 0 0 1 50 187 Tm
+(management, supplier management, search, low stock alert, and CSV export.) Tj
+1 0 0 1 50 172 Tm
+() Tj
+1 0 0 1 50 157 Tm
+(In this project I used important Java concepts such as object-oriented programming,) Tj
+1 0 0 1 50 142 Tm
+(encapsulation, collections framework, exception handling, file handling, multithreading,) Tj
+1 0 0 1 50 127 Tm
+(Swing GUI components, and JDBC.) Tj
+1 0 0 1 50 112 Tm
+() Tj
+1 0 0 1 50 97 Tm
+(The application starts from Main.java, initializes the database, and opens the main) Tj
+1 0 0 1 50 82 Tm
+(dashboard. From the dashboard, the user can manage products and suppliers using forms and) Tj
+1 0 0 1 50 67 Tm
+(buttons. All data is stored in SQLite tables using DAO classes and prepared statements.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 270 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 742 Tm
+() Tj
+1 0 0 1 50 727 Tm
+(This project helped me understand how to build a complete Java desktop application with) Tj
+1 0 0 1 50 712 Tm
+(both frontend and backend integration.) Tj
+1 0 0 1 50 697 Tm
+() Tj
+1 0 0 1 50 682 Tm
+(Thank you.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Pages /Count 9 /Kids [12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 7 0 R >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 9 0 R >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 10 0 R >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 11 0 R >>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002354 00000 n 
+0000004538 00000 n 
+0000006461 00000 n 
+0000008595 00000 n 
+0000010662 00000 n 
+0000012618 00000 n 
+0000014586 00000 n 
+0000017392 00000 n 
+0000017714 00000 n 
+0000017829 00000 n 
+0000017957 00000 n 
+0000018085 00000 n 
+0000018213 00000 n 
+0000018341 00000 n 
+0000018469 00000 n 
+0000018597 00000 n 
+0000018725 00000 n 
+0000018853 00000 n 
+0000018982 00000 n 
+trailer
+<< /Size 22 /Root 21 0 R >>
+startxref
+19033
+%%EOF

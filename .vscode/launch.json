@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Inventory Management System",
+            "request": "launch",
+            "mainClass": "Main",
+            "classPaths": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/lib/sqlite-jdbc.jar"
+            ]
+        }
+    ]
+}
